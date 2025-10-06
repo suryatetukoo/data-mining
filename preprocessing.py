@@ -1,7 +1,7 @@
 
 # Tugas Preprocessing Data Mining
-# Nama: [Nama Anda]
-# NIM: [NIM Anda]
+# Nama: Surya Tetuko Budi Atmaja
+# NIM: A11.2023.14941
 
 import pandas as pd
 import numpy as np
